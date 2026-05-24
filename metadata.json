@@ -1,0 +1,10 @@
+{
+  "name": "Remix: BookBridge",
+  "description": "A professional marketplace for buying, selling, and donating books, featuring AI-powered recommendations, nearby library maps, and real-time chat.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
